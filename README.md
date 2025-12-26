@@ -33,3 +33,31 @@ This is essentially a **binary classification problem**: given two text inputs (
 - **Visualization and Metrics Reporting**  
   Visualize results and report metrics such as accuracy, precision, recall, and F1-score.
 
+---
+
+## 📚 References
+
+- Quora Question Pairs dataset — Kaggle competition challenge for duplicate question detection  
+  https://www.kaggle.com/c/quora-question-pairs  
+
+- NLP feature engineering and text similarity measures  
+
+- Machine learning and deep learning approaches for sentence similarity  
+
+---
+
+## 🤖 Future Improvements
+
+- Use advanced deep learning models such as **BERT** or **Sentence Transformers**  
+- Incorporate semantic embeddings (e.g., **GloVe**, **FastText**)  
+- Deploy the model using **Streamlit** or **FastAPI** for real-time prediction  
+
+---
+
+## 👩‍💻 Author
+
+**Mahima Bachhav**  
+B.Tech CSE, IIT (ISM) Dhanbad  
+Interest: Natural Language Processing & Machine Learning  
+
+🔗 GitHub: https://github.com/Mahima-Bachhav
